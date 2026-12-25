@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.parquet
+*.joblib
+*.cbm
+*.txt
+!requirements.txt
+*.npy
+*.pt
+*.safetensors
+minilm_esci_best/
+raw/
