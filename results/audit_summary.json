@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "dataset": "amazon-science/esci-data (us, small_version==1)",
+  "versions": {
+    "polars": "1.35.2",
+    "pyarrow": "23.0.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "torch": "2.14.1",
+    "transformers": "5.24.1"
+  },
+  "splits": {
+    "train_sub": {
+      "rows": 335658,
+      "queries": 16710,
+      "E_pct": 43.33,
+      "S_pct": 35.15,
+      "C_pct": 4.53,
+      "I_pct": 17.0
+    },
+    "val": {
+      "rows": 83995,
+      "queries": 4178,
+      "E_pct": 43.3,
+      "S_pct": 35.3,
+      "C_pct": 4.64,
+      "I_pct": 16.75
+    },
+    "test": {
+      "rows": 181701,
+      "queries": 8956,
+      "E_pct": 43.87,
+      "S_pct": 34.98,
+      "C_pct": 4.46,
+      "I_pct": 16.69
+    }
+  },
+  "query_overlap_train_test": 0,
+  "query_overlap_trainsub_val": 0,
+  "test_unique_product_overlap_pct": 21.08,
+  "test_rows_seen_product_pct": 25.62,
+  "test_query_unseen_ratio_tertiles": [
+    0.688,
+    0.882
+  ]
+}
