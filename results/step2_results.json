@@ -1,0 +1,29 @@
+{
+  "val_ndcg10": {
+    "random": 0.5743,
+    "bm25": 0.6777,
+    "logreg": 0.7015
+  },
+  "logreg_C": 0.1,
+  "ms_per_query": {
+    "features": 5.8,
+    "logreg_predict": 0.01
+  },
+  "features": [
+    "bm25_title",
+    "bm25_brand",
+    "bm25_color",
+    "bm25_bullet",
+    "bm25_sum_z",
+    "bm25_sum_rank",
+    "tfidf_cos",
+    "cov_title",
+    "cov_any",
+    "jaccard_title",
+    "brand_in_query",
+    "q_len",
+    "title_len",
+    "has_brand",
+    "has_color"
+  ]
+}
