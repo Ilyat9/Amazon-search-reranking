@@ -1,0 +1,108 @@
+{
+  "val_ndcg10_default": 0.7235,
+  "val_ndcg10_tuned": 0.725,
+  "val_tertiles": [
+    0.694,
+    0.7319,
+    0.746
+  ],
+  "MRR@10_exact": 0.7837,
+  "PR_AUC_exact": 0.5913,
+  "lgbm_predict_ms_per_query": 0.3,
+  "optuna_trials": 10,
+  "best_params": {
+    "learning_rate": 0.07231948770651485,
+    "num_leaves": 48,
+    "min_child_samples": 187,
+    "subsample": 0.9100531293444458,
+    "colsample_bytree": 0.9757995766256756,
+    "reg_alpha": 3.7958531426706403,
+    "reg_lambda": 0.3728942986384149,
+    "lambdarank_truncation_level": 29
+  },
+  "best_iter": 231,
+  "top10_shap": [
+    [
+      "char_cos_z",
+      0.1891
+    ],
+    [
+      "cov_any_z",
+      0.1545
+    ],
+    [
+      "bullet_chars",
+      0.0846
+    ],
+    [
+      "cov_title",
+      0.0746
+    ],
+    [
+      "cov_any_rk",
+      0.0695
+    ],
+    [
+      "title_len",
+      0.0689
+    ],
+    [
+      "char_cos",
+      0.0656
+    ],
+    [
+      "cov_any",
+      0.0647
+    ],
+    [
+      "tfidf_cos_z",
+      0.0543
+    ],
+    [
+      "brand_in_query",
+      0.0467
+    ]
+  ],
+  "top10_perm_drop": [
+    [
+      "char_cos_z",
+      0.02423
+    ],
+    [
+      "cov_any_z",
+      0.00849
+    ],
+    [
+      "title_len",
+      0.00579
+    ],
+    [
+      "cov_title",
+      0.00541
+    ],
+    [
+      "prefix_cov",
+      0.00529
+    ],
+    [
+      "bullet_chars",
+      0.00522
+    ],
+    [
+      "cov_any",
+      0.0043
+    ],
+    [
+      "cov_any_rk",
+      0.00348
+    ],
+    [
+      "char_cos",
+      0.00337
+    ],
+    [
+      "bm25_brand",
+      0.00319
+    ]
+  ]
+}
