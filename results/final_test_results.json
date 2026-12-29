@@ -1,0 +1,151 @@
+{
+  "test_rows": 181701,
+  "test_queries": 8956,
+  "test_unseen_tertile_cuts": [
+    0.688,
+    0.882
+  ],
+  "table": [
+    {
+      "model": "Random (5 seeds)",
+      "ndcg10": 0.5776,
+      "tertiles": [
+        0.5621,
+        0.5727,
+        0.5965
+      ],
+      "linear_ndcg10": 0.7613,
+      "mrr10_exact": 0.6104,
+      "pr_auc_exact": 0.4385,
+      "ms_per_query": 0.0
+    },
+    {
+      "model": "BM25",
+      "ndcg10": 0.6857,
+      "tertiles": [
+        0.6595,
+        0.6885,
+        0.7054
+      ],
+      "linear_ndcg10": 0.8195,
+      "mrr10_exact": 0.7399,
+      "pr_auc_exact": 0.5033,
+      "ms_per_query": 4.99
+    },
+    {
+      "model": "LogReg 4-class",
+      "ndcg10": 0.7098,
+      "tertiles": [
+        0.6839,
+        0.7125,
+        0.7293
+      ],
+      "linear_ndcg10": 0.83,
+      "mrr10_exact": 0.7739,
+      "pr_auc_exact": 0.5824,
+      "ms_per_query": 5.0
+    },
+    {
+      "model": "LGBM LambdaRank",
+      "ndcg10": 0.728,
+      "tertiles": [
+        0.7003,
+        0.7308,
+        0.7489
+      ],
+      "linear_ndcg10": 0.8399,
+      "mrr10_exact": 0.7931,
+      "pr_auc_exact": 0.5958,
+      "ms_per_query": 9.06
+    },
+    {
+      "model": "Zero-shot MiniLM",
+      "ndcg10": 0.7405,
+      "tertiles": [
+        0.7183,
+        0.7412,
+        0.759
+      ],
+      "linear_ndcg10": 0.8485,
+      "mrr10_exact": 0.8099,
+      "pr_auc_exact": 0.6049,
+      "ms_per_query": 20.13
+    },
+    {
+      "model": "Fine-tuned MiniLM",
+      "ndcg10": 0.778,
+      "tertiles": [
+        0.7644,
+        0.7768,
+        0.7912
+      ],
+      "linear_ndcg10": 0.8707,
+      "mrr10_exact": 0.839,
+      "pr_auc_exact": 0.7058,
+      "ms_per_query": 25.78
+    },
+    {
+      "model": "Blend (floored_zscore, a=0.15)",
+      "ndcg10": 0.7809,
+      "tertiles": [
+        0.7676,
+        0.7786,
+        0.7952
+      ],
+      "linear_ndcg10": 0.8722,
+      "mrr10_exact": 0.8419,
+      "pr_auc_exact": 0.6405,
+      "ms_per_query": 34.84
+    }
+  ],
+  "bootstrap_ci": [
+    {
+      "pair": "BM25 - Random",
+      "delta": 0.1082,
+      "ci_low": 0.1037,
+      "ci_high": 0.1123
+    },
+    {
+      "pair": "LogReg - BM25",
+      "delta": 0.0241,
+      "ci_low": 0.0213,
+      "ci_high": 0.027
+    },
+    {
+      "pair": "LGBM - LogReg",
+      "delta": 0.0182,
+      "ci_low": 0.0155,
+      "ci_high": 0.0209
+    },
+    {
+      "pair": "ZS_MiniLM - LGBM",
+      "delta": 0.0125,
+      "ci_low": 0.0092,
+      "ci_high": 0.0158
+    },
+    {
+      "pair": "FT_MiniLM - ZS_MiniLM",
+      "delta": 0.0375,
+      "ci_low": 0.0342,
+      "ci_high": 0.0409
+    },
+    {
+      "pair": "FT_MiniLM - LGBM",
+      "delta": 0.05,
+      "ci_low": 0.0461,
+      "ci_high": 0.0539
+    },
+    {
+      "pair": "Blend - FT_MiniLM",
+      "delta": 0.0029,
+      "ci_low": 0.0018,
+      "ci_high": 0.0041
+    },
+    {
+      "pair": "Blend - LGBM",
+      "delta": 0.0529,
+      "ci_low": 0.0494,
+      "ci_high": 0.0565
+    }
+  ]
+}
