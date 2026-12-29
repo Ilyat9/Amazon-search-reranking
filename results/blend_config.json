@@ -1,0 +1,10 @@
+{
+  "method": "floored_zscore",
+  "alpha_lgb": 0.15,
+  "best_z_alpha": 0.15,
+  "best_z_val": 0.7799,
+  "best_r_alpha": 0.15,
+  "best_r_val": 0.7774,
+  "val_ce_ndcg10": 0.7768,
+  "val_ce_ms_per_query": 20.78
+}
