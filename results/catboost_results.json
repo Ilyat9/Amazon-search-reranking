@@ -1,0 +1,18 @@
+{
+  "train_sec": 15.5,
+  "best_iter": 467,
+  "val_ndcg10": 0.7243,
+  "test": {
+    "ndcg10": 0.7261,
+    "tertiles": [
+      0.6983,
+      0.7282,
+      0.7479
+    ],
+    "linear_ndcg10": 0.8392,
+    "mrr10_exact": 0.7877,
+    "pr_auc_exact": 0.596,
+    "predict_ms_per_query": 0.03,
+    "total_ms_per_query": 8.78
+  }
+}
